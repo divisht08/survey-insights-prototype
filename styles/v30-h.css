@@ -1,0 +1,8 @@
+/* v30 22 Dec — insight tabs work the same way (js/v30-tabs22.js) */
+.v30 .v30-t22-by{margin:0 0 10px;padding:7px 10px;border-radius:6px;background:#f1f5fe;color:#3c4043;font-size:12.5px;line-height:1.45}
+.v30 .v30-t22-by b{font-weight:600;color:#202124}
+.v30 .v30-t22-by span{display:block;color:#5f6368;font-style:italic;margin-top:2px}
+.v30 .v30-t22-empty{margin:8px 0;padding:28px 20px;border:1px dashed #dadce0;border-radius:10px;text-align:center;color:#5f6368;font-size:13px}
+.v30 .v30-t22-empty b{display:block;color:#202124;font-size:14px;margin-bottom:4px}
+.v30 .v30-t22-empty p{margin:0 0 10px}
+.v30 .v30-t22-empty p:last-child{margin:0}
